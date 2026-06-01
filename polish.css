@@ -1,0 +1,70 @@
+/* 1. Brand Preloader */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--bg-color);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.8s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.8s ease;
+}
+
+#preloader h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(3rem, 8vw, 8rem);
+    color: var(--text-color);
+    letter-spacing: 0.1em;
+    opacity: 0;
+    animation: fadeIn 0.8s ease forwards 0.2s;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+.hide-preloader {
+    transform: translateY(-100%);
+    opacity: 0;
+}
+
+/* 2. Scroll Physics (Wrapper) */
+body {
+    /* Prevent native bouncing/scrolling mess if lerping */
+    overscroll-behavior-y: none;
+}
+
+#smooth-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#smooth-content {
+    width: 100%;
+    will-change: transform;
+}
+
+/* 3. Reveal Animations */
+.grid-item, .section-header {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Slight delay for grid items to cascade */
+.grid-item:nth-child(2) { transition-delay: 0.1s; }
+.grid-item:nth-child(3) { transition-delay: 0.2s; }
+.grid-item:nth-child(4) { transition-delay: 0.3s; }
+.grid-item:nth-child(5) { transition-delay: 0.4s; }
+
+.reveal {
+    opacity: 1;
+    transform: translateY(0);
+}
