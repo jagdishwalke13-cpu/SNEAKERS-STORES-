@@ -1,9 +1,11 @@
 /* Global Tokens */
 :root {
-    --bg-color: #F5F4F0;
-    --text-color: #332E2B;
-    --heading-font: 'Clash Display', sans-serif;
-    --body-font: 'Inter', -apple-system, BlinkMacSystemFont, "San Francisco", sans-serif;
+    --bg-primary: #0A0A0A;
+    --text-primary: #FFFFFF;
+    --text-secondary: #8E8E93;
+    --accent-glow: rgba(255, 255, 255, 0.03);
+    --heading-font: 'Clash Display', 'Helvetica Now Display', sans-serif;
+    --body-font: 'Inter', -apple-system, sans-serif;
     --spacing-xs: 0.5rem;
     --spacing-sm: 1rem;
     --spacing-md: 2rem;
@@ -18,13 +20,13 @@
 }
 
 body {
-    background-color: var(--bg-color);
-    color: var(--text-color);
     font-family: var(--body-font);
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.5;
+    overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    line-height: 1.6;
-    overflow-x: hidden;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -60,29 +62,49 @@ p {
 }
 
 .logo {
+    position: absolute;
+    top: 40px;
+    left: 5%;
     font-family: var(--heading-font);
-    font-size: 1.8rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
+    font-size: 24px;
+    font-weight: 800;
+    text-decoration: none;
+    color: var(--text-primary);
     text-transform: uppercase;
+    letter-spacing: 0.05em;
 }
 
-.nav a {
-    color: var(--text-color);
+.nav-links {
+    position: absolute;
+    top: 40px;
+    right: 5%;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.nav-link {
     text-decoration: none;
-    margin-left: 2.5rem;
+    color: var(--text-primary);
+    font-size: 14px;
     font-weight: 500;
-    font-size: 1rem;
+    position: relative;
+    padding: 8px 0;
     transition: opacity 0.3s ease;
 }
 
-.nav a:hover {
-    opacity: 0.5;
+.nav-link:hover, .nav-link.active {
+    opacity: 0.7;
+}
+
+/* Remove old underline effect from nav-link hover */
+.nav-link::after {
+    display: none;
 }
 
 /* Layout - Bento Grid */
 .main-content {
-    padding: 0 var(--spacing-lg) var(--spacing-lg);
+    padding: 140px var(--spacing-lg) var(--spacing-lg);
     max-width: 1600px;
     margin: 0 auto;
 }
@@ -339,9 +361,9 @@ p {
     height: 700px;
     overflow: hidden;
     background-color: #332E2B;
-    background-image: linear-gradient(135deg, #332E2B 0%, #1a1716 100%);
+    background-image: url('https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=2000&auto=format&fit=crop');
     background-size: cover;
-    background-position: center;
+    background-position: center 40%;
     display: flex;
     align-items: flex-end;
 }

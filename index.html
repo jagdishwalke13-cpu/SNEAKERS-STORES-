@@ -39,50 +39,77 @@
     <div id="smooth-wrapper">
         <div id="smooth-content">
 
-            <header class="header">
-                <div class="logo">SHOUES</div>
-                <nav class="nav">
-                    <a href="#">Collection</a>
-                    <a href="#">Heritage</a>
-                    <a href="#">Cart (0)</a>
-                </nav>
-            </header>
+            <div id="smart-header-wrapper">
+                <div class="announcement-ticker">Complimentary Global Shipping on Orders Over $250.</div>
+                <header class="header" id="main-header">
+                    <div class="logo">SHOUES</div>
+                    <nav class="nav-links">
+                        <div class="nav-item has-mega">
+                            <a href="#" class="nav-link">Men</a>
+                            <div class="mega-menu">
+                                <div class="mega-content">
+                                    <div class="mega-item">
+                                        <img src="mens_prod_1.png" alt="The Runner">
+                                        <p>The Runner</p><span>$180</span>
+                                    </div>
+                                    <div class="mega-item">
+                                        <img src="mens_prod_2.png" alt="The Classic">
+                                        <p>The Classic</p><span>$160</span>
+                                    </div>
+                                    <div class="mega-item">
+                                        <img src="mens_prod_3.png" alt="The Trail">
+                                        <p>The Trail</p><span>$210</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="nav-item has-mega">
+                            <a href="#" class="nav-link">Women</a>
+                            <div class="mega-menu">
+                                <div class="mega-content">
+                                    <div class="mega-item">
+                                        <img src="womens_prod_1.png" alt="The Runner">
+                                        <p>The Runner</p><span>$180</span>
+                                    </div>
+                                    <div class="mega-item">
+                                        <img src="womens_prod_2.png" alt="The Platform">
+                                        <p>The Platform</p><span>$175</span>
+                                    </div>
+                                    <div class="mega-item">
+                                        <img src="womens_prod_3.png" alt="The Classic">
+                                        <p>The Classic</p><span>$160</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="nav-link">Heritage</a>
+                        <a href="#" id="cart-toggle" class="nav-link">Cart (1)</a>
+                    </nav>
+                </header>
+            </div>
 
             <main class="main-content">
-                <!-- Hero Section -->
-                <section class="bento-grid">
-                    <div class="bento-item hero-text">
-                        <h1>Redefining <br> Minimalist <br> Luxury.</h1>
+                <!-- Hybrid 3D Hero Section -->
+                <section class="hybrid-hero" id="hybridHero">
+                    <!-- Massive Outline Text -->
+                    <h1 class="hero-bg-text" id="heroBgText">SNEAKERS</h1>
+                    
+                    <!-- Floating Sneaker Image -->
+                    <div class="hero-floating-sneaker" id="heroFloatingSneaker">
+                        <!-- Using transparent background image -->
+                        <img src="hero_sneaker_transparent.png" alt="Floating Premium Sneaker" style="transform: scale(1.1);">
+                    </div>
+
+                    <!-- Bottom Left Content Block -->
+                    <div class="hero-bottom-left">
                         <p>The new era of premium sneakers, crafted for those who value subtle elegance, premium materials, and unparalleled comfort.</p>
-                        <div class="hero-actions">
-                            <button class="btn btn-primary">Shop Collection</button>
-                            <button class="btn btn-text">View Lookbook</button>
-                        </div>
+                        <button class="btn hero-outline-btn">Shop Collection</button>
                     </div>
-                    
-                    <div class="bento-item featured-image">
-                        <picture>
-                            <source srcset="featured_sneaker.webp" type="image/webp">
-                            <source srcset="featured_sneaker.png" type="image/png">
-                            <img src="featured_sneaker.png" alt="Featured Sneaker" class="img-fluid" />
-                        </picture>
-                    </div>
-                    
-                    <div class="bento-item product-highlight">
-                        <div class="highlight-content">
-                            <span class="badge">New Arrival</span>
-                            <h2>Model 01</h2>
-                            <p class="color-way">Espresso / Bone</p>
-                            <button class="btn btn-secondary">Explore</button>
-                        </div>
-                    </div>
-                    
-                    <div class="bento-item secondary-image">
-                        <picture>
-                            <source srcset="sneaker_detail.webp" type="image/webp">
-                            <source srcset="sneaker_detail.png" type="image/png">
-                            <img src="sneaker_detail.png" alt="Sneaker Detail Texture" class="img-fluid" />
-                        </picture>
+
+                    <!-- Scroll Indicator -->
+                    <div class="hero-scroll-indicator">
+                        <span class="arrow">↓</span>
+                        <span class="text">SCROLL TO EXPLORE</span>
                     </div>
                 </section>
 
@@ -94,42 +121,22 @@
                     </div>
                     <div class="asymmetric-grid">
                         <div class="grid-item hero-tile">
-                            <picture>
-                                <source srcset="mens_lifestyle.webp" type="image/webp">
-                                <source srcset="mens_lifestyle.png" type="image/png">
-                                <img src="mens_lifestyle.png" loading="lazy" alt="Men's Lifestyle" />
-                            </picture>
+                            <img src="mens_lifestyle.png" loading="lazy" alt="Men's Lifestyle" />
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="mens_prod_1.webp" type="image/webp">
-                                <source srcset="mens_prod_1.png" type="image/png">
-                                <img src="mens_prod_1.png" loading="lazy" alt="Men's Sneaker Sage Green" />
-                            </picture>
+                            <img src="mens_prod_1.png" loading="lazy" alt="Men's Sneaker Sage Green" />
                             <div class="product-overlay"><span>The Runner</span><span>$180</span></div>
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="mens_prod_2.webp" type="image/webp">
-                                <source srcset="mens_prod_2.png" type="image/png">
-                                <img src="mens_prod_2.png" loading="lazy" alt="Men's Sneaker Soft Blue" />
-                            </picture>
+                            <img src="mens_prod_2.png" loading="lazy" alt="Men's Sneaker Soft Blue" />
                             <div class="product-overlay"><span>The Classic</span><span>$160</span></div>
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="mens_prod_3.webp" type="image/webp">
-                                <source srcset="mens_prod_3.png" type="image/png">
-                                <img src="mens_prod_3.png" loading="lazy" alt="Men's Sneaker Muted Brown" />
-                            </picture>
+                            <img src="mens_prod_3.png" loading="lazy" alt="Men's Sneaker Muted Brown" />
                             <div class="product-overlay"><span>The Trail</span><span>$210</span></div>
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="mens_prod_4.webp" type="image/webp">
-                                <source srcset="mens_prod_4.png" type="image/png">
-                                <img src="mens_prod_4.png" loading="lazy" alt="Men's Sneaker Dark Slate" />
-                            </picture>
+                            <img src="mens_prod_4.png" loading="lazy" alt="Men's Sneaker Dark Slate" />
                             <div class="product-overlay"><span>The Court</span><span>$150</span></div>
                         </div>
                     </div>
@@ -143,42 +150,22 @@
                     </div>
                     <div class="asymmetric-grid">
                         <div class="grid-item hero-tile">
-                            <picture>
-                                <source srcset="womens_lifestyle.webp" type="image/webp">
-                                <source srcset="womens_lifestyle.png" type="image/png">
-                                <img src="womens_lifestyle.png" loading="lazy" alt="Women's Lifestyle" />
-                            </picture>
+                            <img src="womens_lifestyle.png" loading="lazy" alt="Women's Lifestyle" />
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="womens_prod_1.webp" type="image/webp">
-                                <source srcset="womens_prod_1.png" type="image/png">
-                                <img src="womens_prod_1.png" loading="lazy" alt="Women's Sneaker Soft Peach" />
-                            </picture>
+                            <img src="womens_prod_1.png" loading="lazy" alt="Women's Sneaker Soft Peach" />
                             <div class="product-overlay"><span>The Runner</span><span>$180</span></div>
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="womens_prod_2.webp" type="image/webp">
-                                <source srcset="womens_prod_2.png" type="image/png">
-                                <img src="womens_prod_2.png" loading="lazy" alt="Women's Sneaker Tan" />
-                            </picture>
+                            <img src="womens_prod_2.png" loading="lazy" alt="Women's Sneaker Tan" />
                             <div class="product-overlay"><span>The Platform</span><span>$175</span></div>
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="womens_prod_3.webp" type="image/webp">
-                                <source srcset="womens_prod_3.png" type="image/png">
-                                <img src="womens_prod_3.png" loading="lazy" alt="Women's Sneaker Light Grey" />
-                            </picture>
+                            <img src="womens_prod_3.png" loading="lazy" alt="Women's Sneaker Light Grey" />
                             <div class="product-overlay"><span>The Classic</span><span>$160</span></div>
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="womens_prod_4.webp" type="image/webp">
-                                <source srcset="womens_prod_4.png" type="image/png">
-                                <img src="womens_prod_4.png" loading="lazy" alt="Women's Sneaker Pale Yellow" />
-                            </picture>
+                            <img src="womens_prod_4.png" loading="lazy" alt="Women's Sneaker Pale Yellow" />
                             <div class="product-overlay"><span>The Slip-On</span><span>$140</span></div>
                         </div>
                     </div>
@@ -192,42 +179,22 @@
                     </div>
                     <div class="asymmetric-grid">
                         <div class="grid-item hero-tile">
-                            <picture>
-                                <source srcset="kids_lifestyle.webp" type="image/webp">
-                                <source srcset="kids_lifestyle.png" type="image/png">
-                                <img src="kids_lifestyle.png" loading="lazy" alt="Kid's Lifestyle" />
-                            </picture>
+                            <img src="kids_lifestyle.png" loading="lazy" alt="Kid's Lifestyle" />
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="kids_prod_1.webp" type="image/webp">
-                                <source srcset="kids_prod_1.png" type="image/png">
-                                <img src="kids_prod_1.png" loading="lazy" alt="Kid's Sneaker Pastel Green" />
-                            </picture>
+                            <img src="kids_prod_1.png" loading="lazy" alt="Kid's Sneaker Pastel Green" />
                             <div class="product-overlay"><span>The Mini Runner</span><span>$110</span></div>
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="kids_prod_2.webp" type="image/webp">
-                                <source srcset="kids_prod_2.png" type="image/png">
-                                <img src="kids_prod_2.png" loading="lazy" alt="Kid's Sneaker Muted Clay" />
-                            </picture>
+                            <img src="kids_prod_2.png" loading="lazy" alt="Kid's Sneaker Muted Clay" />
                             <div class="product-overlay"><span>The Playground</span><span>$95</span></div>
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="kids_prod_3.webp" type="image/webp">
-                                <source srcset="kids_prod_3.png" type="image/png">
-                                <img src="kids_prod_3.png" loading="lazy" alt="Kid's Sneaker Soft Peach" />
-                            </picture>
+                            <img src="kids_prod_3.png" loading="lazy" alt="Kid's Sneaker Soft Peach" />
                             <div class="product-overlay"><span>The Sparkle</span><span>$105</span></div>
                         </div>
                         <div class="grid-item product-tile">
-                            <picture>
-                                <source srcset="kids_prod_4.webp" type="image/webp">
-                                <source srcset="kids_prod_4.png" type="image/png">
-                                <img src="kids_prod_4.png" loading="lazy" alt="Kid's Sneaker Light Lavender" />
-                            </picture>
+                            <img src="kids_prod_4.png" loading="lazy" alt="Kid's Sneaker Light Lavender" />
                             <div class="product-overlay"><span>The Dreamer</span><span>$90</span></div>
                         </div>
                     </div>
@@ -291,6 +258,76 @@
         </div> <!-- End smooth-content -->
     </div> <!-- End smooth-wrapper -->
     
+    <!-- 3. Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="closeCart" class="close-btn">&times;</button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <img src="mens_prod_1.png" alt="Shoe">
+                <div class="cart-item-details">
+                    <p>The Runner</p>
+                    <span>$180</span>
+                </div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <button class="btn btn-primary checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- 4. Luxury Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <!-- 5. Floating Quiz Button -->
+    <button class="quiz-floating-btn" id="quizFloatingBtn">Find Your Perfect Fit ✧</button>
+
+    <!-- 6. Perfect Fit Quiz Overlay -->
+    <div class="quiz-overlay" id="quizOverlay">
+        <div class="quiz-container">
+            <button class="close-btn close-quiz" id="closeQuiz">&times;</button>
+            <div class="quiz-step active" id="step1">
+                <h3>Question 1/3</h3>
+                <h2>Where will you wear them?</h2>
+                <div class="quiz-options">
+                    <button class="quiz-option" onclick="nextQuizStep('step2')">Urban Streets</button>
+                    <button class="quiz-option" onclick="nextQuizStep('step2')">Office & Casual</button>
+                    <button class="quiz-option" onclick="nextQuizStep('step2')">Active & Sports</button>
+                </div>
+            </div>
+            <div class="quiz-step" id="step2">
+                <h3>Question 2/3</h3>
+                <h2>Preferred style?</h2>
+                <div class="quiz-options">
+                    <button class="quiz-option" onclick="nextQuizStep('step3')">Minimalist & Clean</button>
+                    <button class="quiz-option" onclick="nextQuizStep('step3')">Chunky & Bold</button>
+                    <button class="quiz-option" onclick="nextQuizStep('step3')">Vintage Heritage</button>
+                </div>
+            </div>
+            <div class="quiz-step" id="step3">
+                <h3>Question 3/3</h3>
+                <h2>Primary color vibe?</h2>
+                <div class="quiz-options">
+                    <button class="quiz-option" onclick="nextQuizStep('result')">Monochrome (Black/White)</button>
+                    <button class="quiz-option" onclick="nextQuizStep('result')">Earthy & Neutral</button>
+                    <button class="quiz-option" onclick="nextQuizStep('result')">Bright & Expressive</button>
+                </div>
+            </div>
+            <div class="quiz-step" id="result">
+                <h3>Your Match</h3>
+                <h2>The Runner</h2>
+                <img src="mens_prod_1.png" alt="The Runner" class="quiz-result-img">
+                <button class="btn btn-primary quiz-shop-btn">Shop Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP & Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
